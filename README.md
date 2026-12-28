@@ -1,4 +1,4 @@
-# Beef freshness classification: code and results (draft)
+# Beef freshness classification: code and results 
 
 Code for the study of structured pruning, knowledge distillation, quantization
 and phone benchmarking of MobileNetV4-Conv-Small-050. Notebook outputs are removed.
