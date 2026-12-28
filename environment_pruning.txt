@@ -1,0 +1,5 @@
+Versions logged by all 40 pruning runs at safe threshold 0.05 (Colab):
+PyTorch 2.14.1+cu130, timm 1.0.28, torch-pruning 1.6.0
+
+Baselines (trained locally), as recorded by those runs:
+torch 2.13.0+cu130, timm 1.0.28, torch-pruning 1.6.1
